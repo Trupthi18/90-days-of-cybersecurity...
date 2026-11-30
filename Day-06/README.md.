@@ -1,0 +1,8 @@
+Day 6 of 90 with @MyFirstHack. I just looked up my own IP address to see what every website already knows about me.
+It told a stranger I'm in Bengaluru. It named my ISP. It pinned me to coordinates I could paste into Google Maps.
+I didn't share any of that. I just opened a browser.
+What felt uncomfortably specific: the map pin was close enough to my area that it felt like someone knew where I was sitting.
+Today's lesson: every device on the internet has a public IP address — and that address leaks your rough location, your ISP, 
+and what kind of connection you're on, instantly, to every website you visit. No clicks. No permissions. Just the act of connecting.
+84 days left. I'm starting to see the internet the way defenders see it.
+#myfirsthack#learn
