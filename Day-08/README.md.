@@ -1,0 +1,18 @@
+Day 8 of 90 with @MyFirstHack. Week 2 begins, and it starts with passwords.
+I just ran the built-in security check on my browser's saved passwords. 4 of them were flagged as compromised.
+I'd never looked at that list before today.
+Seeing that number made it real. These weren't random accounts. They were passwords I had typed in and trusted without a second thought.
+The belief I had that turned out to be wrong: I thought adding a number and a symbol made a password strong, when length and using a different
+password for every site matter far more.
+Today's lesson: complexity rules are security theatre. Length beats complexity. 
+A different password for every site beats both. And two-factor authentication beats everything,
+because the strongest password in the world dies the moment you type it into the wrong login page.
+What I'm doing about it:
+- Changing the flagged passwords first
+- Using longer passphrases instead of short complex ones
+- Never reusing a password across sites
+- Turning on 2FA wherever it's offered
+- Setting up a password manager so I don't have to remember everything
+Security isn't about being perfect. It's about making yourself a harder target than the next person.
+82 days left. The machines were easier. The humans start now. 🔐
+#myfirsthack
