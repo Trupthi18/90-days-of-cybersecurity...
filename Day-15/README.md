@@ -1,0 +1,7 @@
+Day 15 of 90 with @MyFirstHack. First project done.
+Today I analysed a real phishing email start to finish — the way a SOC analyst would on the job.
+Header analysis. URL submission to VirusTotal and URLScan.io. Social engineering breakdown. Final write-up in the format real SOC tickets take.
+What surprised me most: the sender name looked like a trusted company, but the email headers showed it was sent from a completely different domain.
+Two weeks ago I would have looked at that email and dragged it into spam. Today I produced a one-page incident report on it. The skills feel real now.
+75 days left.
+#myfirsthack
